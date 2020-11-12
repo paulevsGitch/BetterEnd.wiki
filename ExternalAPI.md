@@ -10,7 +10,7 @@ This api based on plugin interface
 ## JSON API
 
 This api based on simple json file ("**end_biome_properties.json**") placed in
-~<your_project>/data/<your_mod_id>/end_biome_properties.json~
+`<your_project>/data/<your_mod_id>/end_biome_properties.json`
 The structure of end_biome_properties.json is simple - each biome has a key in json (its ID path in registry, for example a key for coolmod:desert will be "desert"). Its value is a json object, containing all biome properties. All properties are optional.
 
 **List of supportetd properties:**
