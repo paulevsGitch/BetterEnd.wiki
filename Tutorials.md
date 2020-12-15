@@ -2,7 +2,7 @@
 
 Sometimes for any reasons (transferring the world into a server, installing new mods/datapacks, etc.) you will find that you couldn't go into the End. If you try to use command you will get "unknown" dimension error. This means that you End dimension entry in level.dat is missing.
 
-How to fix it:
+**How to fix it:**
 1. Close your Minecraft;
 2. Install and/or open [NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases);
 3. Find your level.dat (it is located inside your world folder), backup it;
@@ -11,10 +11,10 @@ How to fix it:
 6. Save changes and close NBTExplorer;
 7. Run your Minecraft instance, now everything should be fine. If something still wrong try to repeat steps 4-6.
 
-Here is how this structure should look like:
+**Here is how this structure should look like:**
 ![level.dat structure](images/tutorials/level_structure.png)
 
-If fixing level dat didn't help you then you can try this:
+**If fixing level dat didn't help you then you can try this:**
 1. Get your world seed (using NBTExplorer or Minecraft command /seed);
 2. Create a new world with the same seed;
 3. Close your Minecraft;
