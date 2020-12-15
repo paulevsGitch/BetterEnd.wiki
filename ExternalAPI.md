@@ -18,23 +18,25 @@ The structure of end_biome_properties.json is simple - each biome has a key in J
 
 
 **List of supported properties:**
-- **fogDensity** - **float**, default value is 1.0. Controls fog density in this biome (relative scale), Foggy Mushroomland have value 3.0.
-- **genChance** - **float**, default value is 1.0. It defines how frequent biome will generate in the world, 0.0 will stop biome from generation, values above 1.0 will make it more frequent than others.
-- **type** - **string**, default value is "land". Can be "land" or "void" - allows you to choose where biome will generate - on End islands ("land"), or between them ("void").
+- **fog_density** - **float**, default value is 1.0. Controls fog density in this biome (relative scale), Foggy Mushroomland have value 3.0 and forest biomes have ~2;
+- **generation_chance** - **float**, default value is 1.0. It defines how frequent biome will generate in the world, 0.0 will stop biome from generation, values above 1.0 will make it more frequent than others;
+- **type** - **string**, default value is "land". Can be "land" or "void" - allows you to choose where biome will generate - on End islands ("land"), or between them ("void");
+- **has_caves** - **boolean**, default value is "true". If enabled BetterEnd caves will generate in your biome.
 
 
 **JSON Example:**
 
-In this example "your_first_biome" will have dense fog and will be 5 times more frequent than other biomes, but will generate only in the void between islands. "your_second_biome" will be less frequent than other biomes and will generate on land.
+In this example "your_first_biome" will have dense fog and will be 5 times more frequent than other biomes, but will generate only in the void between islands and will not have caves. "your_second_biome" will be less frequent than other biomes and will generate on land.
 ```
 {
 	"your_first_biome": {
-		"fogDensity": 3.0,
-		"genChance": 5.0,
-		"type": "void"
+		"fog_density": 3.0,
+		"generation_chance": 5.0,
+		"type": "void",
+		"has_caves": false
 	},
 	"your_second_biome": {
-		"genChance": 0.5
+		"generation_chance": 0.5
 	}
 }
 ```
