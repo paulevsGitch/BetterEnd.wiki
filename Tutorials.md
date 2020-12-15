@@ -12,7 +12,7 @@ How to fix it:
 7. Run your Minecraft instance, now everything should be fine. If something still wrong try to repeat steps 4-6.
 
 Here is how this structure should look like:
-![level.dat structure](/images/tutorials/level_structure.png)
+![level.dat structure](images/tutorials/level_structure.png)
 
 If fixing level dat didn't help you then you can try this:
 1. Get your world seed (using NBTExplorer or Minecraft command /seed);
