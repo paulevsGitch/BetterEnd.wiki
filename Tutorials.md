@@ -31,7 +31,10 @@ Proper location of json file in datapack is:
 <datapack_name>/data/<datapck_namespace>/recipes/<your_recipe>.json
 ```
 
+## End Stone Smelter
+
 For the End Stone Smelter recipe format looks like this:
+
 **With all tags:**
 ```
 {
@@ -45,6 +48,7 @@ For the End Stone Smelter recipe format looks like this:
 	"experience": 0.0,
 	"smelttime": 350
 }
+
 ```
 **With only required tags:**
 ```
@@ -56,4 +60,30 @@ For the End Stone Smelter recipe format looks like this:
 	}
 }
 ```
+
 All non-specified non-required tags will have default values
+
+## Infusion Ritual
+
+Recipes for the Infusion Ritual can aslo be added via JSON, they use this format:
+```
+{
+	"group": "infusion",
+	"input": "input_item_id",
+	"result": {
+		"item": "item_id",
+		"count": integer_count
+	},
+	"catalysts": {
+		"north":      "catalyst_id_1",
+		"north_east": "catalyst_id_2",
+		"east":       "catalyst_id_3",
+		"south_east": "catalyst_id_4",
+		"south":      "catalyst_id_5",
+		"south_west": "catalyst_id_6",
+		"west":       "catalyst_id_7",
+		"north_west": "catalyst_id_8"
+	}
+}
+```
+Any catalist and ammount are non-requered tags.
