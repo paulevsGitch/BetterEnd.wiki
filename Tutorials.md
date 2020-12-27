@@ -21,3 +21,39 @@ Sometimes for any reasons (transferring the world into a server, installing new 
 4. Find your level.dat (it is located inside your world folder), backup it;
 5. Open your level.dat with NBTExplorer and copy dimension entries from new level.dat (located inside new world folder). If you are on server then you can replace old level.dat with new level.dat;
 6. Run your Minecraft instance, now everything should be fine.
+
+
+# How To Add Custom Recipes
+
+BetterEnd adds its own crating stations and new recipe mechanics. To add custom recipes for them you can use simple JSON files.
+Proper location of json file in datapack is:
+```
+<datapack_name>/data/<datapck_namespace>/recipes/<your_recipe>.json
+```
+
+For the End Stone Smelter recipe format looks like this:
+**With all tags:**
+```
+{
+	"type": "betterend:alloying",
+	"group": "recipe_group",
+	"ingredients": ["input_item_id_1", "input_item_id_2"],
+	"result": {
+		"item": "item_id",
+		"count": integer_count
+	},
+	"experience": 0.0,
+	"smelttime": 350
+}
+```
+**With only required tags:**
+```
+{
+	"type": "betterend:alloying",
+	"ingredients": ["input_item_id_1", "input_item_id_2"],
+	"result": {
+		"item": "item_id"
+	}
+}
+```
+All non-specified non-required tags will have default values
