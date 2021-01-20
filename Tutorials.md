@@ -23,6 +23,21 @@ Sometimes for any reasons (transferring the world into a server, installing new 
 6. Run your Minecraft instance, now everything should be fine.
 
 
+# How To Fix wrong biome source
+
+If you will load an old world or this world will be generated with other mods probably you will notice that new End biomes are too small, wrong place or missing structures. The reason of this is wrong biome source. This can be fixed in a few steps with [NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases):
+1. Close your Minecraft;
+2. Install and/or open [NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases);
+3. Find your level.dat (it is located inside your world folder), backup it;
+4. Open your level.dat with NBTExplorer;
+5. Find level.dat -> Data -> WorldGenSettings -> dimensions -> minecraft:the_end -> biome_source;
+6. In the "biome_source" group you will find a "type" with string name of current biome source, edit it and replace biome source to "betterend:better_end_biome_source" (without quotes);
+7. Save changes and close NBTExplorer;
+8. Run your Minecraft instance, now everything should be fine. If something still wrong try to repeat steps 4-7.
+
+**Here is how this should look like:**
+![level.dat structure](images/tutorials/level_structure.png)
+
 # How To Add Custom Recipes
 
 BetterEnd adds its own crating stations and new recipe mechanics. To add custom recipes for them you can use simple JSON files.
