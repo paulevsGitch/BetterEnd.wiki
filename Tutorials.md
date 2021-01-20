@@ -1,3 +1,10 @@
+This wiki page contains some tutorials that will help you to fix things
+
+# Contents
+1. [How To Fix Missing End Dimension](#how-to-fix-missing-end-dimension)
+2. [How To Fix Wrong Biome Source](#how-to-fix-wrong-biome-source)
+3. [How To Add Custom Recipes](#how-to-add-custom-recipes)
+
 # How To Fix Missing End Dimension
 
 Sometimes for any reasons (transferring the world into a server, installing new mods/datapacks, etc.) you will find that you couldn't go into the End. If you try to use command you will get "unknown" dimension error. This means that you End dimension entry in level.dat is missing.
@@ -23,7 +30,7 @@ Sometimes for any reasons (transferring the world into a server, installing new 
 6. Run your Minecraft instance, now everything should be fine.
 
 
-# How To Fix wrong biome source
+# How To Fix Wrong Biome Source
 
 If you will load an old world or this world will be generated with other mods probably you will notice that new End biomes are too small, wrong place or missing structures. The reason of this is wrong biome source. This can be fixed in a few steps with [NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases):
 1. Close your Minecraft;
