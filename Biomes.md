@@ -136,7 +136,7 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 
 <table width="100%">
 	<tr>
-		<td colspan="2"><h2></h2>Crystal Mountains</td>
+		<td colspan="2"><h2>Crystal Mountains</h2></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -374,7 +374,7 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 		</td>
 		<td width="400">
 			<div align="center">
-				<img src="./images/biomes/megalake_grove_2021032918.jpg.jpg" width="400">
+				<img src="./images/biomes/megalake_grove_2021032918.jpg" width="400">
 			</div>
 		</td>
 	</tr>
