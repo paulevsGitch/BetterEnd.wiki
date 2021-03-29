@@ -1,4 +1,4 @@
-There are # biomes in BetterEnd mod, this wiki page contains iformation about them
+There are 23 biomes in BetterEnd mod, this wiki page contains iformation about them
 
 # Contents
 ## Land Biomes List:
@@ -73,6 +73,54 @@ There are # biomes in BetterEnd mod, this wiki page contains iformation about th
 		<td width="400">
 			<div align="center">
 				<img src="./images/biomes/blossoming_spiress_2021032915.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Chorus Forest</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Chorus Forest</b> are islands with chorus plants and large mushroom covered trees. Small ponds with charnia as well as violecite ruins can occasionally be found scattered through the forest.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Purple</li>
+				<li><b>Terrain:</b> Chorus Nylium</li>
+				<li>
+					<b>Trees:</b>
+					<ul>
+						<li>Pythadendron Tree</li>
+					</ul>
+				</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Chorus Plant</li>
+						<li>Chorus Grass</li>
+						<li>Tail Moss</li>
+						<li>Purple Polypore</li>
+						<li>Purple Charnia</li>
+						<li>Red Charnia</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+						<li>End Slime</li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/chorus_forest_2021032915.jpg" width="400">
 			</div>
 		</td>
 	</tr>
