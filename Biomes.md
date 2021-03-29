@@ -12,8 +12,8 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 - [[Foggy Mushroomland|Biomes#foggy-mushroomland]]
 - [[Glowing Grasslands|Biomes#glowing-grasslands]]
 - [[Lantern Woods|Biomes#lantern-woods]]
-- [[Megalake Grove|Biomes#megalake-grove]]
 - [[Megalake|Biomes#megalake]]
+- [[Megalake Grove|Biomes#megalake-grove]]
 - [[Neon Oasis|Biomes#neon-oasis]]
 - [[Painted Mountains|Biomes#painted-mountains]]
 - [[Shadow Forest|Biomes#shadow-forest]]
@@ -32,6 +32,13 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 
 ***
 # Land Biomes:
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Amber Land</h2></td>
+	</tr>
+</table>
+<br>
 
 <table width="100%">
 	<tr>
@@ -129,7 +136,254 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 
 <table width="100%">
 	<tr>
-		<td colspan="2"><h2>Gravel Desert</h2></td>
+		<td colspan="2"><h2></h2>Crystal Mountains</td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Crystal Mountains</b> are hilly islands with colorful, glowing crystal peaks protruding from the terrain. The hills are otherwise barren but each island has a border of small meadows.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Light Purple</li>
+				<li><b>Terrain:</b> Crystal Moss, End Stone</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Crystal Grass</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/crystal_mountains_2021032917.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Dragon Graveyards</h2></td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Dry Shrubland</h2></td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Dust Wastelands</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Dust Wastelands</b> is a barren island with an abundance of dust.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Pale-Yellow / Lime</li>
+				<li><b>Terrain:</b> End Stone Dust</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/dust_wastelands_2021032917.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Foggy Mushroomland</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Foggy Mushroomland</b> is a lush biome filled with moss and giant glowing mushrooms. Lakes full of aquatic life can also occasionally be found here.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Blue</li>
+				<li><b>Terrain:</b> End Moss, End Mycelium</li>
+				<li>
+					<b>Trees:</b>
+					<ul>
+						<li>Mossy Glowshroom</li>
+					</ul>
+				</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Blue Vine</li>
+						<li>Creeping Moss</li>
+						<li>Cyan Charnia</li>
+						<li>Cyan Moss</li>
+						<li>Dense Vine</li>
+						<li>End Lily</li>
+						<li>Light Blue Charnia</li>
+						<li>Red Charnia</li>
+						<li>Umbrella moss</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li>Dragonfly</li>
+						<li>End Fish</li>
+						<li>End Slime</li>
+						<li>Cubozoa</li>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/foggy_mushroomland_2021032918.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Glowing Grasslands</h2></td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Lantern Woods</h2></td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Megalake</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Megalake</b> is a lush biome which can feature massive tiered lakes full of colorful life. Menger sponges and bubble coral can also be found in its waters.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Light-Blue</li>
+				<li><b>Terrain:</b> End Moss, End Stone Dust</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Creeping Moss</li>
+						<li>Cyan Charnia</li>
+						<li>End Lily</li>
+						<li>End Lotus</li>
+						<li>Light Blue Charnia</li>
+						<li>Menger Sponge</li>
+						<li>Red Charnia</li>
+						<li>Umbrella Moss</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li>Cubozoa</li>
+						<li>Dragonfly</li>
+						<li>End Fish</li>
+						<li>End Slime</li>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/megalake_2021032918.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Megalake Grove</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Megalake Grove</b> is a lush grove of large, moss-covered trees which can feature multiple shelves of lakes full of colorful life. Menger sponges and bubble coral can also be found in its waters.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Light-Blue</li>
+				<li><b>Terrain:</b> End Moss, End Stone Dust</li>
+				<li>
+					<b>Trees:</b>
+					<ul>
+						<li>Lacugrove Tree</li>
+					</ul>
+				</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Creeping Moss</li>
+						<li>Cyan Charnia</li>
+						<li>End Lily</li>
+						<li>Light Blue Charnia</li>
+						<li>Menger Sponge</li>
+						<li>Red Charnia</li>
+						<li>Umbrella Moss</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li>Cubozoa</li>
+						<li>Dragonfly</li>
+						<li>End Fish</li>
+						<li>End Slime</li>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/megalake_grove_2021032918.jpg.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Painted Mountains</h2></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -157,8 +411,81 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 </table>
 <br>
 
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Shadow Forest</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Shadow Forest</b> is a dark and dangerous forest filled with large mushroom covered trees and hanging vines. Small ponds with charnia can occassionally be found here. Players should watch their step when traveling through this biome as it features thorny plants.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Black</li>
+				<li><b>Terrain:</b> Shadow Grass</li>
+				<li>
+					<b>Trees:</b>
+					<ul>
+						<li>Dragon Tree</li>
+					</ul>
+				</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Murkweed</li>
+						<li>Needlegrass</li>
+						<li>Purple Charnia</li>
+						<li>Purple Polypore</li>
+						<li>Red Charnia</li>
+						<li>Shadow Berry</li>
+						<li>Shadow Plant</li>
+						<li>Tail Moss</li>
+						<li>Twisted Vine</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+						<li>Shadow Walker</li>
+						<li>Phantom</li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/shadow_forest_2021032915.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Sulphuric Springs</h2></td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Umbrella Jungle</h2></td>
+	</tr>
+</table>
+<br>
+
 ***
 # Void Biomes:
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Ice Starfield</h2></td>
+	</tr>
+</table>
+<br>
 
 ***
 # Cave Biomes:
