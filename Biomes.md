@@ -1,7 +1,7 @@
 There are # biomes in BetterEnd mod, this wiki page contains iformation about them
 
 # Contents
-## Land Biomes:
+## Land Biomes List:
 - [[Amber Land|Biomes#amber-land]]
 - [[Blossoming Spires|Biomes#blossoming-spires]]
 - [[Chorus Forest|Biomes#chorus-forest]]
@@ -20,15 +20,15 @@ There are # biomes in BetterEnd mod, this wiki page contains iformation about th
 - [[Sulphur Springs|Biomes#sulphur-springs]]
 - [[Umbrella Jungle|Biomes#umbrella-jungle]]
 
-## Void Biomes:
+## Void Biomes List:
 - [[Ice Starfield|Biomes#ice-starfield]]
 
-## Cave Biomes:
-[[empty aurora cave|Biomes#empty-aurora-cave]]
-[[empty end cave|Biomes#empty-end-cave]]
-[[empty smaragdant cave|Biomes#empty-smaragdant-cave]]
-[[lush aurora cave|Biomes#lush-aurora-cave]]
-[[lush smaragdant cave|Biomes#lush-smaragdant-cave]]
+## Cave Biomes List:
+- [[empty aurora cave|Biomes#empty-aurora-cave]]
+- [[empty end cave|Biomes#empty-end-cave]]
+- [[empty smaragdant cave|Biomes#empty-smaragdant-cave]]
+- [[lush aurora cave|Biomes#lush-aurora-cave]]
+- [[lush smaragdant cave|Biomes#lush-smaragdant-cave]]
 
 ***
 # Land Biomes:
