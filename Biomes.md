@@ -4,6 +4,27 @@ There are # biomes in BetterEnd mod, this wiki page contains iformation about th
 1. [How To Fix Missing End Dimension](#how-to-fix-missing-end-dimension)
 
 # Biomes
+## Land Biomes:
+- [[Amber Land|Biomes#amber-land]]
+- [[Blossoming Spires|Biomes#blossoming-spires]]
+- [[Chorus Forest|Biomes#chorus-forest]]
+- [[Crystal Mountains|Biomes#crystal-mountains]]
+- [[Dragon Graveyards|Biomes#dragon-graveyards]]
+- [[Dry Shrubland|Biomes#dry-shrubland]]
+- [[Dust Wastelands|Biomes#dust-wastelands]]
+- [[Foggy Mushroomland|Biomes#foggy-mushroomland]]
+- [[Glowing Grasslands|Biomes#glowing-grasslands]]
+- [[Lantern Woods|Biomes#lantern-woods]]
+- [[Megalake Grove|Biomes#megalake-grove]]
+- [[Megalake|Biomes#megalake]]
+- [[Neon Oasis|Biomes#neon-oasis]]
+- [[Painted Mountains|Biomes#painted-mountains]]
+- [[Shadow Forest|Biomes#shadow-forest]]
+- [[Sulphur Springs|Biomes#sulphur-springs]]
+- [[Umbrella Jungle|Biomes#umbrella-jungle]]
+
+## Void Biomes:
+- [[Ice Starfield|Biomes#ice-starfield]]
 
 <table width="100%">
 	<tr>
@@ -29,6 +50,52 @@ There are # biomes in BetterEnd mod, this wiki page contains iformation about th
 		<td width="400">
 			<div align="center">
 				<img src="./images/biomes/painted_mountains_2021032914.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Blossoming Spires</h2></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Blossoming Spires</b> are islands and floating spires covered in lush pink and blue foliage and colorful hanging plants. Petals gently fall from above. Silk moth nests can be found here.
+			</div>
+			<br>
+			<ul>
+				<li><b>Fog Color:</b> Pink</li>
+				<li><b>Terrain:</b> Pink Moss</li>
+				<li>
+					<b>Trees:</b>
+					<ul>
+						<li>Tenanea Tree</li>
+					</ul>
+				</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Bulb Vine</li>
+						<li>Bushy Grass</li>
+						<li>Twisted Moss</li>
+						<li>Blossom Berry</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+						<li>Silk Moth</li>
+					</ul>
+				</li>
+			</ul>
+		</td>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/blossoming_spiress_2021032915.jpg" width="400">
 			</div>
 		</td>
 	</tr>
