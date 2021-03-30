@@ -24,10 +24,10 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 				<li><b>Behavior:</b> Passive</li>
 				<li>
 					<b>Biomes:</b>
-					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#sulphur-springs">Sulphur Springs</a>,
 					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#foggy-mushroomland">Foggy Mushroomland</a>,
 					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake">Megalake</a>,
-					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake-grove">Megalake Grove</a>
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake-grove">Megalake Grove</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#sulphur-springs">Sulphur Springs</a>
 				</li>
 				<li><b>Drop:</b> Gelatine</li>
 			</ul>
@@ -53,7 +53,12 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 			<br>
 			<ul>
 				<li><b>Behavior:</b> Passive</li>
-				<li><b>Biomes:</b> Foggy Mushroomland, Megalake, Megalake Grove</li>
+				<li>
+					<b>Biomes:</b>
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#foggy-mushroomland">Foggy Mushroomland</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake">Megalake</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake-grove">Megalake Grove</a>
+				</li>
 				<li><b>Drop:</b> None</li>
 			</ul>
 			<td width="400">
@@ -78,7 +83,13 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 			<br>
 			<ul>
 				<li><b>Behavior:</b> Passive</li>
-				<li><b>Biomes:</b> Foggy Mushroomland, Megalake, Megalake Grove, Sulphur Springs</li>
+				<li>
+					<b>Biomes:</b>
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#foggy-mushroomland">Foggy Mushroomland</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake">Megalake</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake-grove">Megalake Grove</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#sulphur-springs">Sulphur Springs</a>
+				</li>
 				<li><b>Drop:</b> End Fish</li>
 			</ul>
 			<td width="400">
@@ -103,7 +114,14 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 			<br>
 			<ul>
 				<li><b>Behavior:</b> Hostile</li>
-				<li><b>Biomes:</b> Megalake, Megalake Grove, Chorus Forest, Amber Lands, Foggy Mushroomland</li>
+				<li>
+				<b>Biomes:</b>
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#amber-land">Amber Land</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#chorus-forest">Chorus Forest</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#foggy-mushroomland">Foggy Mushroomland</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake">Megalake</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake-grove">Megalake Grove</a>
+				</li>
 				<li><b>Drop:</b> Slimeball</li>
 			</ul>
 			<td width="400">
@@ -128,7 +146,10 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 			<br>
 			<ul>
 				<li><b>Behavior:</b> Hostile</li>
-				<li><b>Biomes:</b> Shadow Forest</li>
+				<li>
+					<b>Biomes:</b>
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#shadow-forest">Shadow Forest</a>
+				</li>
 				<li><b>Drop:</b> None</li>
 			</ul>
 			<td width="400">
@@ -153,7 +174,10 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 			<br>
 			<ul>
 				<li><b>Behavior:</b> Passive</li>
-				<li><b>Biomes:</b> Blossoming Spires</li>
+				<li>
+					<b>Biomes:</b>
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#blossoming-spires">Blossoming Spires</a>
+				</li>
 				<li><b>Drop:</b> Silk Fiber</li>
 			</ul>
 			<td width="400">
