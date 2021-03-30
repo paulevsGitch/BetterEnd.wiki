@@ -14,6 +14,24 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 	<tr>
 		<td colspan="2"><h2>Cubozoa</h2></td>
 	</tr>
+	<tr>
+		<td valign="top">
+			<div align="justify">
+				<b>Cubozoa</b> are glowing jellyish-like mobs that can be found in bodies of water. Their colors vary depending on the biome they are found in. If you are careful they can be captured alive with a bucket, but beware of their poisonous touch.
+			</div>
+			<br>
+			<ul>
+				<li><b>Behavior:</b> Passive</li>
+				<li><b>Biomes:</b> Sulphur Springs, Foggy Mushroomland, Megalake, Megalake Grove</li>
+				<li><b>Drop:</b> Gelatine</li>
+			</ul>
+			<td width="400">
+				<div align="center">
+					<img src="./images/mobs/cubozoa_2021033015.png" width="400">
+				</div>
+			</td>
+		</td>
+	</tr>
 </table>
 <br>
 
