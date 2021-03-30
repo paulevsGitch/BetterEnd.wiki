@@ -66,7 +66,7 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 			<li>
 				<b>Mobs:</b>
 				<ul>
-					<li>End Slime</li>
+					<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-slime"></li>
 					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
 				</ul>
 			</li>
@@ -112,7 +112,7 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 					<b>Mobs:</b>
 					<ul>
 						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
-						<li>Silk Moth</li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#silk-moth"></li>
 					</ul>
 				</li>
 			</ul>
@@ -160,7 +160,7 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 					<b>Mobs:</b>
 					<ul>
 						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
-						<li>End Slime</li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-slime"></li>
 					</ul>
 				</li>
 			</ul>
@@ -290,10 +290,10 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 				<li>
 					<b>Mobs:</b>
 					<ul>
-						<li>Dragonfly</li>
-						<li>End Fish</li>
-						<li>End Slime</li>
-						<li>Cubozoa</li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#dragonfly"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-fish"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-slime"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#cubozoa"></li>
 						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
 					</ul>
 				</li>
@@ -389,10 +389,10 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 				<li>
 					<b>Mobs:</b>
 					<ul>
-						<li>Cubozoa</li>
-						<li>Dragonfly</li>
-						<li>End Fish</li>
-						<li>End Slime</li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#cubozoa"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#dragonfly"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-fish"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-slime"></li>
 						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
 					</ul>
 				</li>
@@ -441,10 +441,10 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 				<li>
 					<b>Mobs:</b>
 					<ul>
-						<li>Cubozoa</li>
-						<li>Dragonfly</li>
-						<li>End Fish</li>
-						<li>End Slime</li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#cubozoa"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#dragonfly"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-fish"></li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-slime"></li>
 						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
 					</ul>
 				</li>
@@ -526,7 +526,7 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 					<b>Mobs:</b>
 					<ul>
 						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
-						<li>Shadow Walker</li>
+						<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#shadow-walker"></li>
 						<li><a href="https://minecraft.gamepedia.com/Phantom">Phantom</a></li>
 					</ul>
 				</li>
@@ -567,8 +567,8 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 			<li>
 				<b>Mobs:</b>
 				<ul>
-					<li>Cubozoa</li>
-					<li>End Fish</li>
+					<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#cubozoa"></li>
+					<li><a href="https://github.com/paulevsGitch/BetterEnd/wiki/Mobs#end-fish"></li>
 					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
 				</ul>
 			</li>
