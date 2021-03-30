@@ -474,6 +474,49 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 	<tr>
 		<td colspan="2"><h2>Umbrella Jungle</h2></td>
 	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Umbrella Jungle</b> is a dense jungle filled with moss and giant mushrooms. Hanging vines, jellyshrooms, and ferns can be found growing on the fungal trees. The air is filled with harmless jellyshroom spores.
+		</div>
+		<br>
+		<ul>
+				<li><b>Fog Color:</b> Cyan/Green</li>
+				<li><b>Terrain:</b> Jungle Moss</li>
+				<li>
+					<b>Trees:</b>
+					<ul>
+						<li>Jellyshroom</li>
+						<li>Umbrella Tree</li>
+					</ul>
+				</li>
+				<li>
+					<b>Plants:</b>
+					<ul>
+						<li>Cyan Charnia</li>
+						<li>Cyan Moss</li>
+						<li>Green Charnia</li>
+						<li>Jungle Fern</li>
+						<li>Jungle Grass</li>
+						<li>Jungle Vine</li>
+						<li>Light Blue Charnia</li>
+						<li>Red Charnia</li>
+						<li>Umbrella Moss</li>
+						<li>Small Jellyshroom</li>
+					</ul>
+				</li>
+				<li>
+					<b>Mobs:</b>
+					<ul>
+						<li>Enderman</li>
+					</ul>
+				</li>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/umbrella_jungle_2021033010.jpg" width="400">
+			</div>
+		</td>
+	</tr>
 </table>
 <br>
 
