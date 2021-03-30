@@ -35,7 +35,47 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 
 <table width="100%">
 	<tr>
-		<td colspan="2"><h2>Amber Land</h2></td>
+		<td colspan="2"><h2>Amber Lands</h2></td>
+	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Amber Lands</b> is a forest of twisting trees and tall vegetation. You can mine amber ore here.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> Amber/Orange</li>
+			<li><b>Terrain:</b> Amber Moss</li>
+			<li>
+				<b>Trees:</b>
+				<ul>
+					<li>Helix Tree</li>
+				</ul>
+			</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Amber Grass</li>
+					<li>Bulb Moss</li>
+					<li>Glowing Pillar</li>
+					<li>Orange Charnia</li>
+					<li>Red Charnia</li>
+					<li>Lanceleaf</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li>End Slime</li>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/amber_lands_2021033010.jpg" width="400">
+			</div>
+		</td>
 	</tr>
 </table>
 <br>
@@ -272,6 +312,44 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 	<tr>
 		<td colspan="2"><h2>Glowing Grasslands</h2></td>
 	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Glowing Grasslands</b> are islands covered with various plants and large flowers which illuminate the terrain. Fireflies drift about in the air.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> Cyan</li>
+			<li><b>Terrain:</b> End Moss</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Blooming Cooksonia</li>
+					<li>Creeping Moss</li>
+					<li>Cyan Charnia</li>
+					<li>Green Charnia</li>
+					<li>Light Blue Charnia</li>
+					<li>Red Charnia</li>
+					<li>Salteago</li>
+					<li>Twisted Umbrella Moss</li>
+					<li>Umbrella Moss</li>
+					<li>Vaiolush Fern</li>
+					<li>Lumecorn</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/glowing_grasslands_2021033010.jpg" width="400">
+			</div>
+		</td>
+	</tr>
 </table>
 <br>
 
@@ -465,7 +543,41 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 
 <table width="100%">
 	<tr>
-		<td colspan="2"><h2>Sulphuric Springs</h2></td>
+		<td colspan="2"><h2>Sulphur Springs</h2></td>
+	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Sulphur Springs</b> islands feature towering geysers and surface vents. If you're brave enough to dive down into the geysers, you'll find sulfur crystals and hydralux growing in the waters.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> Yellow</li>
+			<li><b>Terrain:</b> Brimstone, Sulfuric Rock, End Stone, Flavolite</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Hydralux</li>
+					<li>Orange Charnia</li>
+					<li>Red Charnia</li>
+					<li>Tubeworm</li>
+					<li>Green Charnia</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li>Cubozoa</li>
+					<li>End Fish</li>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/sulphur_springs_2021033011.jpg" width="400">
+			</div>
+		</td>
 	</tr>
 </table>
 <br>
@@ -481,36 +593,37 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 		</div>
 		<br>
 		<ul>
-				<li><b>Fog Color:</b> Cyan/Green</li>
-				<li><b>Terrain:</b> Jungle Moss</li>
-				<li>
-					<b>Trees:</b>
-					<ul>
-						<li>Jellyshroom</li>
-						<li>Umbrella Tree</li>
-					</ul>
-				</li>
-				<li>
-					<b>Plants:</b>
-					<ul>
-						<li>Cyan Charnia</li>
-						<li>Cyan Moss</li>
-						<li>Green Charnia</li>
-						<li>Jungle Fern</li>
-						<li>Jungle Grass</li>
-						<li>Jungle Vine</li>
-						<li>Light Blue Charnia</li>
-						<li>Red Charnia</li>
-						<li>Umbrella Moss</li>
-						<li>Small Jellyshroom</li>
-					</ul>
-				</li>
-				<li>
-					<b>Mobs:</b>
-					<ul>
-						<li>Enderman</li>
-					</ul>
-				</li>
+			<li><b>Fog Color:</b> Cyan/Green</li>
+			<li><b>Terrain:</b> Jungle Moss</li>
+			<li>
+				<b>Trees:</b>
+				<ul>
+					<li>Jellyshroom</li>
+					<li>Umbrella Tree</li>
+				</ul>
+			</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Cyan Charnia</li>
+					<li>Cyan Moss</li>
+					<li>Green Charnia</li>
+					<li>Jungle Fern</li>
+					<li>Jungle Grass</li>
+					<li>Jungle Vine</li>
+					<li>Light Blue Charnia</li>
+					<li>Red Charnia</li>
+					<li>Umbrella Moss</li>
+					<li>Small Jellyshroom</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
 		<td width="400">
 			<div align="center">
 				<img src="./images/biomes/umbrella_jungle_2021033010.jpg" width="400">
@@ -526,6 +639,28 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 <table width="100%">
 	<tr>
 		<td colspan="2"><h2>Ice Starfield</h2></td>
+	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Ice Starfield</b> is an area where various stars of ice generate in the void.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> White</li>
+			<li><b>Terrain:</b> Emerald Ice, Dense Snow</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/ice_starfield_2021033011.jpg" width="400">
+			</div>
+		</td>
 	</tr>
 </table>
 <br>
