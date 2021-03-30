@@ -22,7 +22,13 @@ There are some new mobs added by BetterEnd mod that makes biomes more interestin
 			<br>
 			<ul>
 				<li><b>Behavior:</b> Passive</li>
-				<li><b>Biomes:</b> Sulphur Springs, Foggy Mushroomland, Megalake, Megalake Grove</li>
+				<li>
+					<b>Biomes:</b>
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#sulphur-springs">Sulphur Springs</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#foggy-mushroomland">Foggy Mushroomland</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake">Megalake</a>,
+					<a href="https://github.com/paulevsGitch/BetterEnd/wiki/Biomes#megalake-grove">Megalake Grove</a>
+				</li>
 				<li><b>Drop:</b> Gelatine</li>
 			</ul>
 			<td width="400">
