@@ -527,7 +527,7 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 					<ul>
 						<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
 						<li>Shadow Walker</li>
-						<li>Phantom</li>
+						<li><a href="https://minecraft.gamepedia.com/Phantom">Phantom</a></li>
 					</ul>
 				</li>
 			</ul>
