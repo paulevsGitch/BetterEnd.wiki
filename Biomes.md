@@ -214,12 +214,87 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 	<tr>
 		<td colspan="2"><h2>Dragon Graveyards</h2></td>
 	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Dragon Graveyards</b> feature glowing mushrooms of various sizes and broken pillars of mossy obsidian. Fireflies drift about in the air.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> Red</li>
+			<li><b>Terrain:</b> Sangnum</li>
+			<li>
+				<b>Trees:</b>
+				<ul>
+					<li>Gigantic Amarnita</li>
+				</ul>
+			</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Clawfern</li>
+					<li>Globulagus</li>
+					<li>Large Amarnita</li>
+					<li>Small Amarnita</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/dragon_graveyards_2021051600.jpg" width="400">
+			</div>
+		</td>
+	</tr>
 </table>
 <br>
 
 <table width="100%">
 	<tr>
 		<td colspan="2"><h2>Dry Shrubland</h2></td>
+	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Dry Shrubland</b> is an island covered with a variety of plants. There are no trees, but bushes can occasionally be found.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> Dark orange</li>
+			<li><b>Terrain:</b> Rustiscus</li>
+			<li>
+				<b>Trees:</b>
+				<ul>
+					<li>Lucernia</li>
+				</ul>
+			</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Aeridium</li>
+					<li>Lamellarium</li>
+					<li>Lucernia Bush</li>
+					<li>Lutebus</li>
+					<li>Orango</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/dry_shrubland_2021051600.jpg" width="400">
+			</div>
+		</td>
 	</tr>
 </table>
 <br>
@@ -357,6 +432,49 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 	<tr>
 		<td colspan="2"><h2>Lantern Woods</h2></td>
 	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Lantern Woods</b> are vibrant forests with glowing flowers resembling lanterns hanging from trees and even floating in the sky. Small ponds with lilypads and anemones can occasionally be found in this biome.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> Orange</li>
+			<li><b>Terrain:</b> Rustiscus</li>
+			<li>
+				<b>Trees:</b>
+				<ul>
+					<li>Lucernia</li>
+				</ul>
+			</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Aeridium</li>
+					<li>Aurant Polypore</li>
+					<li>Bolux Mushroom</li>
+					<li>Flamaea</li>
+					<li>Lamellarium</li>
+					<li>Orange Charnia</li>
+					<li>Pond Anemone</li>
+					<li>Red Charnia</li>
+					<li>Ruscus</li>
+					<li>Filalux</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/lantern_woods_2021051600.jpg" width="400">
+			</div>
+		</td>
+	</tr>
 </table>
 <br>
 
@@ -453,6 +571,46 @@ There are 23 biomes in BetterEnd mod, this wiki page contains iformation about t
 		<td width="400">
 			<div align="center">
 				<img src="./images/biomes/megalake_grove_2021032918.jpg" width="400">
+			</div>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table width="100%">
+	<tr>
+		<td colspan="2"><h2>Neon Oasis</h2></td>
+	</tr>
+	<tr>
+	<td valign="top">
+		<div align="justify">
+			<b>Neon Oasis</b> resembles a lush desert. It is filled with large glowing cactus plants and ponds of charnia.
+		</div>
+		<br>
+		<ul>
+			<li><b>Fog Color:</b> Pale-Yellow / Lime</li>
+			<li><b>Terrain:</b> End Stone Dust, End Moss</li>
+			<li>
+				<b>Plants:</b>
+				<ul>
+					<li>Creeping Moss</li>
+					<li>Cyan Charnia</li>
+					<li>Green Charnia</li>
+					<li>Red Charnia</li>
+					<li>Umbrella Moss</li>
+					<li>Neon Cactus</li>
+				</ul>
+			</li>
+			<li>
+				<b>Mobs:</b>
+				<ul>
+					<li><a href="https://minecraft.gamepedia.com/Enderman">Enderman</a></li>
+				</ul>
+			</li>
+		</ul>
+		<td width="400">
+			<div align="center">
+				<img src="./images/biomes/neon_oasis_2021051600.jpg" width="400">
 			</div>
 		</td>
 	</tr>
