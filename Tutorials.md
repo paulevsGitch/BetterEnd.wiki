@@ -96,7 +96,8 @@ Recipes for the Infusion Ritual can aslo be added via JSON, they use this format
 	"input": "input_item_id",
 	"result": {
 		"item": "item_id",
-		"count": integer_count
+		"count": integer_count,
+		"nbt": "{NBT}"
 	},
 	"catalysts": {
 		"north":      "catalyst_id_1",
