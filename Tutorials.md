@@ -92,23 +92,26 @@ All non-specified non-required tags will have default values
 Recipes for the Infusion Ritual can aslo be added via JSON, they use this format:
 ```
 {
-	"group": "infusion",
-	"input": "input_item_id",
-	"result": {
-		"item": "item_id",
-		"count": integer_count,
-		"nbt": "{NBT}"
+	"type": "betterend:infusion",
+	"input": {
+		"item": "input_item_id"
 	},
+	"result": {
+		"item": "result_item_id",
+		"nbt": "{NBT}",
+		"count": integer_count
+	},
+	"time": 300,
 	"catalysts": {
-		"north":      "catalyst_id_1",
+		"north": "catalyst_id_1",
 		"north_east": "catalyst_id_2",
-		"east":       "catalyst_id_3",
+		"east": "catalyst_id_3",
 		"south_east": "catalyst_id_4",
-		"south":      "catalyst_id_5",
+		"south": "catalyst_id_5",
 		"south_west": "catalyst_id_6",
-		"west":       "catalyst_id_7",
+		"west": "catalyst_id_7",
 		"north_west": "catalyst_id_8"
 	}
 }
 ```
-Any catalist and ammount are non-requered tags.
+Catalists, amount, time and NBT tags are non-requered.
