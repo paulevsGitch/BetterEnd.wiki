@@ -39,9 +39,10 @@ If you will load an old world or this world will be generated with other mods pr
 3. Find your level.dat (it is located inside your world folder), backup it;
 4. Open your level.dat with NBTExplorer;
 5. Find level.dat -> Data -> WorldGenSettings -> dimensions -> minecraft:the_end -> biome_source;
-6. In the "biome_source" group you will find a "type" with string name of current biome source, edit it and replace biome source to "betterend:better_end_biome_source" (without quotes);
-7. Save changes and close NBTExplorer;
-8. Run your Minecraft instance, now everything should be fine. If something still wrong try to repeat steps 4-7.
+6. In the "biome_source" group you will find a "type" with string name of current biome source, edit it and replace biome source to "betterend:better_end_biome_source" (without quotes) for 1.16.5 and "bclib:end_biome_source" for 1.17+;
+7. If instead "seed" tag you have "preset" or other tags - remove them and create seed tag with your world seed value. You can copy it from other parts of level.dat.
+8. Save changes and close NBTExplorer;
+9. Run your Minecraft instance, now everything should be fine. If something still wrong try to repeat steps 4-7.
 
 **Here is how this should look like:**
 
